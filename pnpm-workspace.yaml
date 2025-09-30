@@ -1,0 +1,4 @@
+# pnpm-workspace.yaml
+packages:
+  - 'apps/*'      # Aquí irán frontend y backend
+  - 'packages/*'  # Aquí irán los tipos compartido
